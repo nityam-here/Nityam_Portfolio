@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nityam Singh Thakur | Portfolio | AI Guide Developer</title>
+    <meta name="description" content="Portfolio of Nityam Singh Thakur, Second-Year B.Tech CSE (Data Science) Undergraduate Student. Featuring an interactive 3D Guide Assistant.">
+    <meta name="keywords" content="Nityam Singh Thakur, Portfolio, B.Tech CSE, Data Science, Three.js, GSAP, 3D Avatar, AI Guide">
+    <meta name="author" content="Nityam Singh Thakur">
+    <link rel="icon" type="image/png" href="/assets/avatar_guide-rVm1rQ0R.png">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Nityam Singh Thakur | Portfolio">
+    <meta property="og:description" content="Interactive 3D portfolio of Nityam Singh Thakur with a digital guide assistant.">
+    <meta property="og:image" content="assets/avatar.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;700&family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+  <script type="module" crossorigin src="/assets/index-C7yCHJyb.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-DVP3q14w.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="loader-content">
+            <div class="loader-logo">NITYAM</div>
+            <div class="loader-ring">
+                <span></span>
+            </div>
+            <div class="loader-progress-bar">
+                <div id="loader-progress" class="loader-progress"></div>
+            </div>
+            <div class="loader-percentage" id="loader-percentage">0%</div>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-progress-container" class="scroll-progress-container">
+        <div id="scroll-progress" class="scroll-progress"></div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-text">NITYAM</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#hero" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                    <li class="nav-item"><a href="#journey" class="nav-link">Journey</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                    <li class="nav-item"><a href="#achievements" class="nav-link">Stats</a></li>
+                    <!-- <li class="nav-item"><a href="#resume" class="nav-link">Resume</a></li> -->
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="hamburger-menu" id="hamburger-menu" aria-label="Toggle Navigation menu">
+                <span class="bar bar-1"></span>
+                <span class="bar bar-2"></span>
+                <span class="bar bar-3"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-container">
+        <!-- 1. Hero Section -->
+        <section id="hero" class="section hero-section">
+            <div class="hero-container container">
+                <div class="hero-info-panel" id="hero-info-panel">
+
+                    <h1 class="hero-title">
+                        <span class="greeting">HI, I'M</span>
+                        <span class="name-gradient">Nityam Singh Thakur</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        <span class="typing-text-wrapper">
+                            <span id="typing-text" class="typing-text"></span><span class="cursor-typing">|</span>
+                        </span>
+                    </h2>
+                    <p class="hero-desc">
+                        Second-Year B.Tech CSE (Data Science) student bridging statistics and creative frontend architectures.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">
+                            <span class="btn-text">View Projects</span>
+                            <span class="btn-glow"></span>
+                            <i class="fa-solid fa-arrow-right icon-btn"></i>
+                        </a>
+                        <!-- <a href="#resume" class="btn btn-secondary">
+                            <span class="btn-text">Interactive Resume</span>
+                            <i class="fa-solid fa-file-contract icon-btn"></i>
+                        </a> -->
+                    </div>
+
+                </div>
+                <div class="hero-visual-panel" id="hero-visual-panel">
+                    <div class="profile-frame">
+                        <img src="/assets/avatar_guide-rVm1rQ0R.png" alt="Nityam Singh Thakur" class="hero-profile-img">
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-down-hint">
+                <span class="scroll-label">Scroll Down</span>
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. About Me Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <h2 class="section-title reveal-el">ABOUT</h2>
+                <div class="about-grid">
+                    <div class="about-card-wrapper reveal-el">
+                        <!-- Profile Card -->
+                        <div class="about-card">
+                            <div class="card-inner-glow"></div>
+                            <div class="profile-img-container">
+                                <img src="/assets/avatar_guide-rVm1rQ0R.png" alt="Nityam Singh Thakur" class="profile-img">
+                                <div class="avatar-ring"></div>
+                            </div>
+                            <div class="profile-info">
+                                <span class="profile-label">NAME</span>
+                                <h3 class="profile-name">Nityam Singh Thakur</h3>
+                                <span class="profile-label">ROLE</span>
+                                <p class="profile-role">CSE Data Science Student</p>
+                                <span class="profile-label">LOCATION</span>
+                                <p class="profile-location"><i class="fa-solid fa-location-dot"></i> Indore, India</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-details reveal-el">
+                        <div class="details-text">
+                            <h3>Combining Data Heuristics with Graphics</h3>
+                            <p>
+                                I am an undergraduate computer science engineer with an academic path directed toward <strong>Data Science</strong>. I seek to couple numerical computation with human-centric interfaces to create memorable user experiences.
+                            </p>
+                            <p>
+                                This portfolio is a showcase of clean frontend architectures, reflecting my interest in mathematical layouts, grid geometries, and responsive kinematics.
+                            </p>
+                        </div>
+                        
+                        <div class="education-panel">
+                            <h4 class="edu-title">EDUCATION ROADMAP</h4>
+                            <div class="edu-timeline">
+                                <div class="edu-item">
+                                    <div class="edu-bullet"></div>
+                                    <div class="edu-header">
+                                        <span class="edu-duration">2024 - PRESENT</span>
+                                        <h5>B.Tech in Computer Science & Engineering (Data Science)</h5>
+                                    </div>
+                                    <p class="edu-inst">Acropolis Institute of Technology and Research</p>
+                                    <p class="edu-desc">Focus areas: Object Oriented Analysis, Data Structures, Discrete Mathematics, and MySQL.</p>
+                                </div>
+                                <div class="edu-item">
+                                    <div class="edu-bullet"></div>
+                                    <div class="edu-header">
+                                        <span class="edu-duration">2025 - PRESENT</span>
+                                        <h5>PR Lead – Data Science Analytics Club (DSAC)</h5>
+                                    </div>
+                                    <p class="edu-inst">Student Activity & Leadership</p>
+                                    <p class="edu-desc">Assigned as public relations leader to direct community engagement, manage communications, organize seminars, and promote analytics learning cycles.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Skills Section -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <h2 class="section-title reveal-el">SKILLS</h2>
+                <div class="skills-showcase">
+                    <div class="skills-grid-new">
+                        <!-- C++ -->
+                        <div class="skill-pill reveal-el" data-tilt>
+                            <i class="fa-solid fa-circle-dot skill-icon-c"></i>
+                            <div class="skill-meta">
+                                <h4>C++</h4>
+                                <span>Core Systems Programming</span>
+                            </div>
+                        </div>
+                        <!-- C -->
+                        <div class="skill-pill reveal-el" data-tilt>
+                            <i class="fa-solid fa-code skill-icon-c"></i>
+                            <div class="skill-meta">
+                                <h4>C</h4>
+                                <span>Low-Level Mechanics</span>
+                            </div>
+                        </div>
+                        <!-- JavaScript -->
+                        <div class="skill-pill reveal-el" data-tilt>
+                            <i class="fa-brands fa-js-square skill-icon-js"></i>
+                            <div class="skill-meta">
+                                <h4>JavaScript</h4>
+                                <span>Interactive Mechanics & ES6</span>
+                            </div>
+                        </div>
+                        <!-- HTML -->
+                        <div class="skill-pill reveal-el" data-tilt>
+                            <i class="fa-brands fa-html5 skill-icon-html5"></i>
+                            <div class="skill-meta">
+                                <h4>HTML5</h4>
+                                <span>Semantic Document Nodes</span>
+                            </div>
+                        </div>
+                        <!-- CSS -->
+                        <div class="skill-pill reveal-el" data-tilt>
+                            <i class="fa-brands fa-css3-alt skill-icon-css3"></i>
+                            <div class="skill-meta">
+                                <h4>CSS3</h4>
+                                <span>Layout Flexbox/Grid systems</span>
+                            </div>
+                        </div>
+                        <!-- Git -->
+                        <div class="skill-pill reveal-el" data-tilt>
+                            <i class="fa-brands fa-git-alt skill-icon-git"></i>
+                            <div class="skill-meta">
+                                <h4>Git</h4>
+                                <span>VCS Log Management</span>
+                            </div>
+                        </div>
+                        <!-- GitHub -->
+                        <div class="skill-pill reveal-el" data-tilt>
+                            <i class="fa-brands fa-github skill-icon-github"></i>
+                            <div class="skill-meta">
+                                <h4>GitHub</h4>
+                                <span>Remote Pipelines & Actions</span>
+                            </div>
+                        </div>
+                        <!-- VS Code -->
+                        <div class="skill-pill reveal-el" data-tilt>
+                            <i class="fa-solid fa-laptop-code skill-icon-vscode"></i>
+                            <div class="skill-meta">
+                                <h4>VS Code</h4>
+                                <span>Editor IDE Extensions</span>
+                            </div>
+                        </div>
+                        <!-- DSA -->
+                        <div class="skill-pill reveal-el" data-tilt>
+                            <i class="fa-solid fa-cubes skill-icon-dsa"></i>
+                            <div class="skill-meta">
+                                <h4>DSA</h4>
+                                <span>Algorithms & Graph Trees</span>
+                            </div>
+                        </div>
+                        <!-- OOP -->
+                        <div class="skill-pill reveal-el" data-tilt>
+                            <i class="fa-solid fa-shapes skill-icon-oop"></i>
+                            <div class="skill-meta">
+                                <h4>OOP</h4>
+                                <span>Encapsulation / Inheritance</span>
+                            </div>
+                        </div>
+                        <!-- DBMS -->
+                        <div class="skill-pill reveal-el" data-tilt>
+                            <i class="fa-solid fa-database skill-icon-db"></i>
+                            <div class="skill-meta">
+                                <h4>DBMS</h4>
+                                <span>Relational SQL Tables</span>
+                            </div>
+                        </div>
+                        <!-- Operating Systems -->
+                        <div class="skill-pill reveal-el" data-tilt>
+                            <i class="fa-solid fa-terminal skill-icon-os"></i>
+                            <div class="skill-meta">
+                                <h4>Operating Systems</h4>
+                                <span>Threads & Memory Management</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Learning Journey Section -->
+        <section id="journey" class="section journey-section">
+            <div class="container">
+                <h2 class="section-title reveal-el">JOURNEY</h2>
+                
+                <div class="journey-timeline-container">
+                    <div class="timeline-line"></div>
+                    
+                    <!-- Item 1 -->
+                    <div class="journey-item reveal-el journey-left">
+                        <div class="journey-node"></div>
+                        <div class="journey-content">
+                            <div class="journey-date">LATE 2024</div>
+                            <h3>B.Tech Initiation (CSE)</h3>
+                            <p>Began my CSE (Data Science) undergraduate curriculum. Established programming foundations, coding in C and C++, and mastered core algebraic math logic.</p>
+                            <span class="journey-tag">C/C++</span>
+                            <span class="journey-tag">Discrete Math</span>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="journey-item reveal-el journey-right">
+                        <div class="journey-node"></div>
+                        <div class="journey-content">
+                            <div class="journey-date">EARLY 2025</div>
+                            <h3>Data Science & Structures</h3>
+                            <p>Expanded into Data Structures & Algorithms (DSA), OOP principles, and relational DBMS. Began querying datasets using Python structures and database queries.</p>
+                            <span class="journey-tag">DSA</span>
+                            <span class="journey-tag">SQL</span>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="journey-item reveal-el journey-left">
+                        <div class="journey-node"></div>
+                        <div class="journey-content">
+                            <div class="journey-date">MID 2025</div>
+                            <h3>Interactive Interface Design</h3>
+                            <p>Integrated WebGL and creative scripting engines (Three.js and GSAP) into frontend applications. Programmed customized physics, shaders, and animations.</p>
+                            <span class="journey-tag">Three.js</span>
+                            <span class="journey-tag">WebGL</span>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="journey-item reveal-el journey-right">
+                        <div class="journey-node"></div>
+                        <div class="journey-content">
+                            <div class="journey-date">FUTURE FOCUS</div>
+                            <h3>Neural Network Topologies</h3>
+                            <p>Preparing to explore deep learning architectures, automated data engineering pipelines, and apply for developer internships at high-growth teams.</p>
+                            <span class="journey-tag">Machine Learning</span>
+                            <span class="journey-tag">Data Pipelines</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Projects Section -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <h2 class="section-title reveal-el">PROJECTS</h2>
+                
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card reveal-el">
+                        <div class="project-inner">
+                            <div class="project-img-area">
+                                <img src="/assets/proj-1-BeAlLHwO.png" alt="Portfolio Website Project" class="project-img">
+                                <div class="project-overlay-glow"></div>
+                            </div>
+                            <div class="project-content">
+                                <div class="project-tags">
+                                    <span class="p-tag">Three.js</span>
+                                    <span class="p-tag">GSAP</span>
+                                    <span class="p-tag">HTML5</span>
+                                </div>
+                                <h3 class="project-title">3D Interactive Portfolio</h3>
+                                <p class="project-desc">
+                                    A high-end responsive showcase compiling a custom WebGL avatar controller, layout transformations, and scrolling triggers.
+                                </p>
+                                <!-- <div class="project-links">
+                                    <a href="https://github.com" target="_blank" class="btn-icon"><i class="fa-brands fa-github"></i> Repository</a>
+                                    <a href="#" class="btn-icon btn-icon-primary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Active Link</a>
+                                </div> -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card reveal-el">
+                        <div class="project-inner">
+                            <div class="project-img-area">
+                                <img src="/assets/proj-2-B8SPubWN.png" alt="Weather App Project" class="project-img">
+                                <div class="project-overlay-glow"></div>
+                            </div>
+                            <div class="project-content">
+                                <div class="project-tags">
+                                    <span class="p-tag">Vanilla JS</span>
+                                    <span class="p-tag">REST API</span>
+                                    <span class="p-tag">CSS Grid</span>
+                                </div>
+                                <h3 class="project-title">Atmospheric Weather App</h3>
+                                <p class="project-desc">
+                                    A responsive client connecting weather web services. Renders coordinates graphs, sunset cycles, and neon atmospheric warning banners.
+                                </p>
+                                <!-- <div class="project-links">
+                                    <a href="https://github.com" target="_blank" class="btn-icon"><i class="fa-brands fa-github"></i> Repository</a>
+                                    <a href="#" class="btn-icon btn-icon-primary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Active Link</a>
+                                </div> -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card reveal-el">
+                        <div class="project-inner">
+                            <div class="project-img-area">
+                                <img src="/assets/proj-3-BFtcvPLf.png" alt="To-Do App Project" class="project-img">
+                                <div class="project-overlay-glow"></div>
+                            </div>
+                            <div class="project-content">
+                                <div class="project-tags">
+                                    <span class="p-tag">LocalStorage</span>
+                                    <span class="p-tag">Filter Nodes</span>
+                                    <span class="p-tag">Glassmorphic</span>
+                                </div>
+                                <h3 class="project-title">Prioritized Task Tracker</h3>
+                                <p class="project-desc">
+                                    A workspace organizer featuring custom task priorities, localStorage backups, complete state lists, and smooth GSAP item additions.
+                                </p>
+                                <!-- <div class="project-links">
+                                    <a href="https://github.com" target="_blank" class="btn-icon"><i class="fa-brands fa-github"></i> Repository</a>
+                                    <a href="#" class="btn-icon btn-icon-primary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Active Link</a>
+                                </div> -->
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- 7. Achievements Section -->
+        <section id="achievements" class="section achievements-section">
+            <div class="container">
+                <h2 class="section-title reveal-el">ACHIEVEMENTS</h2>
+                
+                <div class="achievements-dashboard">
+                    <!-- Stat Card 1 -->
+                    <div class="stat-card reveal-el">
+                        <div class="card-inner-glow"></div>
+                        <div class="stat-val" style="font-size: 2.2rem; line-height: 1.2;">PR Lead</div>
+                        <h3 class="stat-title">Selected for DSAC</h3>
+                        <p class="stat-description">Public Relations Leader of Data Science Analytics Club directing community engagement.</p>
+                    </div>
+
+                    <!-- Stat Card 2 -->
+                    <div class="stat-card reveal-el">
+                        <div class="card-inner-glow"></div>
+                        <div class="stat-val"><span class="counter-num" data-val="5">0</span>+</div>
+                        <h3 class="stat-title">Technical Certifications</h3>
+                        <p class="stat-description">Credited in database administration, algorithmic analysis, and responsive development.</p>
+                    </div>
+
+                    <!-- Stat Card 3 -->
+                    <div class="stat-card reveal-el">
+                        <div class="card-inner-glow"></div>
+                        <div class="stat-val"><span class="counter-num" data-val="15">0</span>+</div>
+                        <h3 class="stat-title">Contests Participated</h3>
+                        <p class="stat-description">Participations in competitive rounds, testing speed and logic optimization.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Resume Section (Commented out as resume is not ready yet) -->
+        <!-- 
+        <section id="resume" class="section resume-section">
+            <div class="container">
+                <h2 class="section-title reveal-el">PROFESSIONAL RESUME</h2>
+                
+                <div class="resume-glass-card reveal-el">
+                    <div class="card-inner-glow"></div>
+                    <div class="resume-grid">
+                        <div class="resume-left-col">
+                            <i class="fa-solid fa-graduation-cap resume-section-icon"></i>
+                            <h3>Nityam Singh Thakur</h3>
+                            <p class="resume-sub">B.Tech Student specializing in CSE Data Science</p>
+                            
+                            <div class="resume-highlights">
+                                <div class="highlight-item">
+                                    <span class="hl-dot"></span>
+                                    <p><strong>Core Languages:</strong> C++, C, JavaScript, SQL, HTML/CSS</p>
+                                </div>
+                                <div class="highlight-item">
+                                    <span class="hl-dot"></span>
+                                    <p><strong>Methodologies:</strong> OOP, Data Structures, Relational DBMS</p>
+                                </div>
+                                <div class="highlight-item">
+                                    <span class="hl-dot"></span>
+                                    <p><strong>Academic Focus:</strong> Computer Science & Engineering (Data Science)</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="resume-right-col">
+                            <div class="resume-action-box">
+                                <h4>Curriculum Vitae</h4>
+                                <p>Review my detailed academic achievements, programming assignments, database structures, and development activities.</p>
+                                <a href="#" class="btn btn-primary" id="resume-download-trigger">
+                                    <span class="btn-text">Download PDF Resume</span>
+                                    <i class="fa-solid fa-arrow-down-long icon-btn"></i>
+                                </a>
+                                <span class="file-info-label">PDF Format // Size: ~1.2MB // Signed Verification active</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        -->
+
+        <!-- 9. Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <h2 class="section-title reveal-el">GET IN TOUCH</h2>
+                
+                <div class="contact-grid">
+                    <div class="contact-details-panel reveal-el">
+                        <h3>Contact Me</h3>
+                        <p class="contact-sub">I am open to queries, internships, and collaborative development opportunities. Feel free to reach out.</p>
+                        
+                        <div class="contact-info-list">
+                            <div class="info-item">
+                                <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="info-text">
+                                    <span>EMAIL</span>
+                                    <a href="mailto:nityamsinghthakur@gmail.com" class="info-link">nityamsinghthakur@gmail.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="info-item">
+                                <div class="info-icon"><i class="fa-solid fa-location-arrow"></i></div>
+                                <div class="info-text">
+                                    <span>LOCATION</span>
+                                    <span class="info-val">Indore, India</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-connect">
+                            <div class="social-links">
+                                <a href="https://www.linkedin.com/in/nityam-singh-thakur-aab150393?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Form Panel -->
+                    <div class="contact-form-panel reveal-el">
+                        <div class="card-inner-glow"></div>
+                        <form id="portfolio-contact-form" class="contact-form" novalidate>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <input type="text" id="form-name" required placeholder=" " autocomplete="name">
+                                    <label for="form-name">Name</label>
+                                    <span class="form-bar"></span>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <input type="email" id="form-email" required placeholder=" " autocomplete="email">
+                                    <label for="form-email">Email Address</label>
+                                    <span class="form-bar"></span>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <input type="text" id="form-subject" required placeholder=" ">
+                                    <label for="form-subject">Subject</label>
+                                    <span class="form-bar"></span>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <textarea id="form-message" required placeholder=" " rows="5"></textarea>
+                                    <label for="form-message">Your Message</label>
+                                    <span class="form-bar"></span>
+                                </div>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                                <span class="btn-text">Send Message</span>
+                                <span class="btn-glow"></span>
+                                <i class="fa-solid fa-paper-plane icon-btn"></i>
+                            </button>
+                            
+                            <div id="form-status" class="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="copyright">&copy; 2026 NITYAM SINGH THAKUR. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
+    <!-- GSAP (Animation Engine) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- Custom Scripts -->
+</body>
+</html>
